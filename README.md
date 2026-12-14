@@ -6,10 +6,9 @@ Built with Streamlit, LangChain, LangGraph and Groq, the application enables use
 
 ## Live Demo
 
-**Deployment status:** Local application tested; cloud deployment pending.
+**Deployment status:** Successfully deployed on Streamlit Community Cloud.
 
-<!-- Replace the following placeholder with the deployed Streamlit Cloud URL. -->
-**Live application:** Coming soon
+**Live application:** [Launch InsightAI](https://insightai-business-analytics-agent-m5nkcmfpbhyediczeyrrst.streamlit.app/)
 
 ## Problem Statement
 
